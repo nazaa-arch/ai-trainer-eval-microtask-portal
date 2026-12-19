@@ -1,5 +1,7 @@
 # AI Trainer & Agent Evaluation Micro-Task Portal
 
+[![CI](https://github.com/nazaa-arch/ai-trainer-eval-microtask-portal/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/ai-trainer-eval-microtask-portal/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A human-in-the-loop (HITL) micro-task portal for AI trainers and code reviewers evaluating **technical accuracy**, **code maintainability**, **UI visual craft**, **accessibility/UX**, and **instruction following** of coding agents.
 
 Inspired by the growing demand for AI Trainer & Agent Evaluator workflows in Indonesia and globally, this starter repository pairs a **zero-dependency Python evaluation engine & REST API** with a **Next.js / TypeScript trainer workspace**.
